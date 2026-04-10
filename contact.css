@@ -1,0 +1,412 @@
+.contact-section {
+  padding: 60px 60px 80px;
+}
+
+.contact-section h1 {
+  font-size: 42px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+/* left chef image */
+.contact-image {
+  width: 280px;
+  flex-shrink: 0;
+  background: #d5f6ff;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.contact-image img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.contact-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* form row - two inputs side by side */
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group.full-width {
+  width: 100%;
+}
+
+.form-group label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #888;
+  letter-spacing: 0.8px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #555;
+  outline: none;
+  background: white;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #aaa;
+}
+
+/* its for enquiry type dopdown*/
+.form-group select {
+  appearance: none;
+  cursor: pointer;
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  padding-right: 40px;
+}
+
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #555;
+  outline: none;
+  resize: none;
+  height: 130px;
+  font-family: sans-serif;
+  transition: 0.3s;
+}
+
+.form-group textarea:focus {
+  border-color: #aaa;
+}
+
+.submit-btn {
+  padding: 14px 35px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  width: fit-content;
+  transition: 0.3s;
+}
+
+.newsletter {
+  background-color: #d5f6ff;
+  padding: 60px 40px 0;
+  text-align: center;
+  overflow: hidden;
+  border-radius: 20px;
+  margin: 0 40px 60px;
+}
+
+.newsletter h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.newsletter p {
+  font-size: 14px;
+  color: #555;
+  max-width: 480px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.newsletter-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.newsletter-img-left img {
+  width: 200px;
+  object-fit: contain;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 6px 6px 6px 16px;
+  border-radius: 30px;
+  flex: 1;
+  max-width: 380px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.newsletter-btn {
+  padding: 10px 22px ;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 35px;
+  font-size: 14px;
+  cursor:pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+
+.newsletter-img-right img {
+  width: 200px;
+  object-fit: contain;
+}
+
+.checkout-recipes {
+  padding: 20px 60px 60px;
+}
+
+.checkout-recipes h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.like-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.footer {
+  padding: 60px 60px 30px;
+  border-top: 1px solid #eee;
+}
+
+.footer-top {
+  margin-bottom: 40px;
+}
+
+.footer-brand {
+  max-width: 260px;
+}
+
+.footer-brand img {
+  height: 35px;
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #000;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: #888;
+}
+
+.footer-bottom a {
+  color: red;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .contact-section {
+    padding: 40px 40px 60px;
+  }
+
+  .contact-image {
+    width: 220px;
+  }
+
+  .newsletter {
+    margin: 0 30px 40px;
+  }
+
+  .checkout-recipes {
+    padding: 20px 40px 40px;
+  }
+
+  .like-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer {
+    padding: 40px 40px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 30px 20px 50px;
+  }
+
+  .contact-section h1 {
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+
+  .contact-layout {
+    flex-direction: column;
+  }
+
+  .contact-image {
+    width: 100%;
+    max-height: 250px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .newsletter {
+    margin: 0 20px 40px;
+    padding: 40px 20px 0;
+  }
+
+  .newsletter h2 {
+    font-size: 24px;
+  }
+
+  .newsletter-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .newsletter-img-left,
+  .newsletter-img-right {
+    display: none;
+  }
+
+  .newsletter-form {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .checkout-recipes {
+    padding: 20px 20px 40px;
+  }
+
+  .like-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .footer {
+    padding: 40px 20px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .footer-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section h1 {
+    font-size: 26px;
+  }
+
+  .like-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .submit-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    padding: 12px;
+    border-radius: 15px;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+  }
+
+  .newsletter-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
